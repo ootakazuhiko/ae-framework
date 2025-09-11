@@ -114,6 +114,8 @@ We welcome international contributions! Please see our [Contributing Guide](CONT
   - [CodeX Quick Start](docs/integrations/QUICK-START-CODEX.md)
 - [API Reference](docs/reference/API.md)
 - [CLI Commands](docs/reference/CLI-COMMANDS-REFERENCE.md)
+ - [Testing + DDD Docs Index](docs/roadmap/TESTING-DDD-INDEX.md)
+ - [CI Label Gating Policy](docs/ci/label-gating.md)
 
 ### 🧪 CI Quick Guide
 

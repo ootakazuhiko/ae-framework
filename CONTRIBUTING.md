@@ -6,6 +6,12 @@
 3. Make your changes
 4. Submit a pull request
 
+### CI and PR Labels
+- See `docs/ci/label-gating.md` for label-driven gates:
+  - `enforce-artifacts`, `enforce-testing`, `enforce-coverage`, `coverage:<pct>`, `trace:<id>`, `pr-summary:detailed`
+- On `main`, artifacts validation and BDD lint are enforced by default.
+- PR summary is auto-posted from collected artifacts; add `[detailed]` in title/body for a more detailed summary.
+
 ## Code Standards
 - Follow existing code style
 - Add tests for new features
